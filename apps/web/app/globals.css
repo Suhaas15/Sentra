@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --cmd-bg: #05080f;
+  --cmd-surface: rgba(12, 18, 32, 0.92);
+  --cmd-elevated: rgba(20, 28, 48, 0.85);
+  --cmd-border: rgba(34, 211, 238, 0.12);
+  --cmd-border-strong: rgba(34, 211, 238, 0.28);
+  --cmd-text: #e8edf5;
+  --cmd-muted: #8b9cb3;
+  --cmd-cyan: #22d3ee;
+  --cmd-green: #34d399;
+  --cmd-amber: #fbbf24;
+  --cmd-red: #f87171;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 6px currentColor, 0 0 14px currentColor;
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 10px currentColor, 0 0 24px currentColor;
+    opacity: 0.9;
+  }
+}
+
+@keyframes subtle-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--cmd-bg);
+  color: var(--cmd-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+}
+
+a {
+  color: var(--cmd-cyan);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
